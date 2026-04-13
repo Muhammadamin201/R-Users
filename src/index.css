@@ -1,0 +1,23 @@
+.warp{
+  width: max-content;
+  display: inline-block;
+  border: 4px solid blue;
+  margin: 5px;
+}
+
+img{
+  width: 100px;
+  height: 100px;
+}
+
+.box{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.list{
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
